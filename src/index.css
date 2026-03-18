@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* *{
+   color: #fff;
+}
+body{
+  background-color: #111;
+} */
+
+#tasklist::-webkit-scrollbar {
+  display: none; 
+}
+
+#tasklist {
+  -ms-overflow-style: none;  
+  scrollbar-width: none; 
+  scroll-behavior: smooth; 
+}
+
